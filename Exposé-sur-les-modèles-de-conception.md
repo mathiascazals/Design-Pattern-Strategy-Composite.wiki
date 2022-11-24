@@ -1,0 +1,1 @@
+Nous présenterons dans ce Wiki deux situations où rentrerons en jeu deux patrons de conception (Design Pattern)
